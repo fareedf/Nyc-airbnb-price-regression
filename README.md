@@ -1,6 +1,6 @@
 # NYC Airbnb Price Regression 
 
-A notebook that cleans the NYC Airbnb Open Data (AB_NYC_2019.csv) and predicts listing prices using linear, Lasso, Ridge, and ElasticNet regression, plus polynomial extensions and spatial visualizations.
+A notebook that cleans the NYC Airbnb Open Data (https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data) and predicts listing prices using linear, Lasso, Ridge, and ElasticNet regression, plus polynomial extensions and spatial visualizations.
 
 ## Contents
 
