@@ -1,4 +1,4 @@
-# NYC Airbnb Price Regression (CP322 A1)
+# NYC Airbnb Price Regression 
 
 A notebook that cleans the NYC Airbnb Open Data (AB_NYC_2019.csv) and predicts listing prices using linear, Lasso, Ridge, and ElasticNet regression, plus polynomial extensions and spatial visualizations.
 
